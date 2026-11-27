@@ -20,6 +20,7 @@ Rather than relying exclusively on current traffic conditions, the proposed syst
 - [Project Structure](#project-structure)
 - [Experimental Evaluation](#experimental-evaluation)
 - [Research Contributions](#research-contributions)
+- [Sustainable Development Goals (SDGs)](#sustainable-development-goals-sdgs)
 - [Potential Applications](#potential-applications)
 - [Documentation](#documentation)
 - [Team Members](#team-members)
@@ -181,17 +182,27 @@ The repository contains research documentation, model resources, presentations, 
 Capstone-Predictive-Dynamic-Route-Recommendation/
 │
 ├── Drafts/
+│
 ├── models/
+│
 ├── project_report_imgs/
+│
 ├── prototype/
+│
 ├── research_papers/
 │
 ├── Abstract.txt
+│
 ├── Capstone_Final_Review_Presentation.pptx
+│
 ├── Capstone_Project_Report_Final.pdf
+│
 ├── Capstone_Research_Paper_Final.pdf
+│
 ├── CLIMATE_06_Literature_Review.xlsx
+│
 ├── README.md
+│
 └── LICENSE
 ```
 
@@ -224,6 +235,73 @@ The project focuses on integrating predictive intelligence with dynamic route re
 - Introducing benefit-reliability-based route evaluation.
 - Addressing unnecessary rerouting through more informed route-switching decisions.
 - Combining predictive and optimization-based approaches within a unified framework.
+
+## Sustainable Development Goals (SDGs)
+
+The Predictive Dynamic Route Recommendation project aligns with the United Nations Sustainable Development Goals (SDGs) by addressing challenges associated with urban mobility, intelligent transportation infrastructure, traffic congestion, and environmental sustainability.
+
+The proposed framework has potential contributions to four important Sustainable Development Goals.
+
+### SDG 3: Good Health and Well-Being
+
+**Theory:**
+
+Sustainable transportation contributes to public health by addressing the adverse effects of traffic congestion, road transportation inefficiencies, and vehicle-related air pollution. Reducing unnecessary travel delays and supporting more efficient mobility can contribute indirectly to healthier urban environments.
+
+**Application in the Project:**
+
+The predictive route recommendation framework uses traffic forecasting and dynamic travel-time estimation to identify more efficient travel routes. By supporting better-informed routing decisions, the system has the potential to reduce unnecessary congestion exposure and support future emergency transportation applications.
+
+**Official UN Reference:** [SDG 3 - Good Health and Well-Being](https://sdgs.un.org/goals/goal3)
+
+### SDG 9: Industry, Innovation and Infrastructure
+
+**Theory:**
+
+SDG 9 emphasizes the development of resilient infrastructure, sustainable industrialization, and technological innovation. Intelligent transportation systems represent an important application of digital technologies in improving the efficiency and reliability of existing infrastructure.
+
+**Application in the Project:**
+
+The project integrates short-term traffic forecasting, dynamic travel-time estimation, graph-based A* optimization, and benefit-reliability-based route evaluation. This combination demonstrates how predictive intelligence and algorithmic optimization can be applied to develop smarter and more adaptive transportation infrastructure.
+
+**Official UN Reference:** [SDG 9 - Industry, Innovation and Infrastructure](https://sdgs.un.org/goals/goal9)
+
+### SDG 11: Sustainable Cities and Communities
+
+**Theory:**
+
+SDG 11 focuses on making cities inclusive, safe, resilient, and sustainable. Efficient urban transportation and improved mobility are essential for reducing congestion and supporting sustainable city development.
+
+**Application in the Project:**
+
+The proposed system supports sustainable urban mobility by incorporating predicted traffic conditions into route recommendation. Dynamic route optimization and benefit-reliability evaluation help identify efficient alternatives while discouraging unnecessary route changes. This approach has the potential to improve traffic management and contribute to more efficient urban transportation networks.
+
+**Official UN Reference:** [SDG 11 - Sustainable Cities and Communities](https://sdgs.un.org/goals/goal11)
+
+### SDG 13: Climate Action
+
+**Theory:**
+
+SDG 13 emphasizes taking action to combat climate change and its impacts. Transportation efficiency is relevant to climate action because unnecessary vehicle travel, prolonged idling, and inefficient routing can contribute to fuel consumption and greenhouse gas emissions.
+
+**Application in the Project:**
+
+By incorporating predicted traffic conditions and dynamic route optimization, the proposed framework can support more efficient route selection and potentially reduce avoidable travel delays. With additional fuel-consumption and emission-aware optimization, the framework could be extended to prioritize routes that minimize environmental impact.
+
+**Official UN Reference:** [SDG 13 - Climate Action](https://sdgs.un.org/goals/goal13)
+
+### SDG Alignment Summary
+
+| SDG | Goal | Project Contribution |
+|---|---|---|
+| SDG 3 | Good Health and Well-Being | Potential reduction in congestion exposure and support for efficient emergency transportation. |
+| SDG 9 | Industry, Innovation and Infrastructure | Application of predictive intelligence and optimization in intelligent transportation infrastructure. |
+| SDG 11 | Sustainable Cities and Communities | Support for efficient urban mobility and adaptive traffic management. |
+| SDG 13 | Climate Action | Potential reduction in avoidable travel inefficiencies and scope for emission-aware routing. |
+
+**Overall Contribution:**
+
+The project demonstrates how predictive analytics and intelligent route optimization can contribute to sustainable transportation systems. By combining traffic forecasting with dynamic route recommendation, the framework supports the broader objectives of smarter infrastructure, sustainable urban mobility, and environmentally conscious transportation.
 
 ## Potential Applications
 
@@ -265,8 +343,7 @@ This project was collaboratively developed by the following team members as part
 
 ## Repository
 
-**GitHub:**  
-https://github.com/Spark1805/Capstone-Predictive-Dynamic-Route-Recommendation
+**GitHub:** [Predictive Dynamic Route Recommendation](https://github.com/Spark1805/Capstone-Predictive-Dynamic-Route-Recommendation)
 
 ## License
 
